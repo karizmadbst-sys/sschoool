@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix Remix SNAKE: THE SCHOOL",
+  "description": "First-person 3D survival horror inside a massive three-story school hunted by an intelligent giant serpent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
